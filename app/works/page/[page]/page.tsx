@@ -11,7 +11,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: { page: string } }): Promise<Metadata> {
   return {
-    title: `制作実績（${params.page}ページ目） | しゅう | Webコーダー ポートフォリオ`,
+    title: `制作実績（${params.page}ページ目） | しゅう | Web制作・開発 ポートフォリオ`,
     description: 'Next.js / TypeScript / microCMS / WordPress での制作実績一覧。',
   };
 }

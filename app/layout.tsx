@@ -7,9 +7,9 @@ import RevealInit from '@/components/RevealInit';
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
-const SITE_NAME = 'しゅう | Webコーダー ポートフォリオ';
+const SITE_NAME = 'しゅう | Web制作・開発 ポートフォリオ';
 const SITE_DESC =
-  'CS20年 × Webコーディング × AI活用。実装と進行でチームに長く伴走するWebコーダー「しゅう」のポートフォリオ。';
+  '接客・CS20年 × Web制作・開発 × AI活用。使う人の困りごとを聞き出して言葉にし、AIを使って確かに作るWeb制作・開発者「しゅう」のポートフォリオ。';
 
 export const metadata: Metadata = {
   // 相対パスのOG画像などを絶対URLに解決するための基準

@@ -1,9 +1,9 @@
 export default function Footer() {
   return (
     <footer className="mx-auto flex max-w-wrap flex-wrap items-center justify-between gap-3 border-t border-line px-6 py-10 font-mono text-[12.5px] text-muted">
-      <span>© 2026 しゅう ／ Webコーダー</span>
+      <span>© 2026 しゅう ／ Web制作・開発</span>
       <div className="flex flex-wrap items-center gap-4">
-        <span>CS20年 × Webコーディング × AI活用</span>
+        <span>接客・CS20年 × Web制作・開発 × AI活用</span>
         <a
           href="https://x.com/shu_web_net"
           target="_blank"

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import ContactForm from './ContactForm';
 
-const TITLE = 'お問い合わせ | しゅう | Webコーダー ポートフォリオ';
+const TITLE = 'お問い合わせ | しゅう | Web制作・開発 ポートフォリオ';
 const DESC = 'Webサイト制作・コーディングに関するご相談・お問い合わせはこちらから。';
 
 export const metadata: Metadata = {

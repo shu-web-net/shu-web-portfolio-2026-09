@@ -20,7 +20,7 @@ export async function generateMetadata({
   params: { type: BlogTypeSlug; page: string };
 }): Promise<Metadata> {
   return {
-    title: `${TYPE_LABEL[params.type]}一覧（${params.page}ページ目） | しゅう | Webコーダー ポートフォリオ`,
+    title: `${TYPE_LABEL[params.type]}一覧（${params.page}ページ目） | しゅう | Web制作・開発 ポートフォリオ`,
   };
 }
 

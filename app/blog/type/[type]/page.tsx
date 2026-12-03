@@ -10,7 +10,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: { type: BlogTypeSlug } }): Promise<Metadata> {
   return {
-    title: `${TYPE_LABEL[params.type]}一覧 | しゅう | Webコーダー ポートフォリオ`,
+    title: `${TYPE_LABEL[params.type]}一覧 | しゅう | Web制作・開発 ポートフォリオ`,
     description: `${TYPE_LABEL[params.type]}の一覧。`,
   };
 }

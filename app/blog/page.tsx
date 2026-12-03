@@ -5,7 +5,7 @@ import Pagination from '@/components/Pagination';
 import { getBlogListPage } from './shared';
 
 export const metadata: Metadata = {
-  title: 'ブログ | しゅう | Webコーダー ポートフォリオ',
+  title: 'ブログ | しゅう | Web制作・開発 ポートフォリオ',
   description: 'Web制作の学習記録・実装tipsから、日々の記録まで。',
 };
 

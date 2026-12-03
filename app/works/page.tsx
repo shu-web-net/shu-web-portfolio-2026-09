@@ -4,7 +4,7 @@ import Pagination from '@/components/Pagination';
 import { getWorksPageData } from './shared';
 
 export const metadata: Metadata = {
-  title: '制作実績 | しゅう | Webコーダー ポートフォリオ',
+  title: '制作実績 | しゅう | Web制作・開発 ポートフォリオ',
   description: 'Next.js / TypeScript / microCMS / WordPress での制作実績一覧。保育園グループサイト（全70園規模）、企業LP、個人開発など。',
 };
 

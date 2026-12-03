@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     fields: 'title,description,eyecatch,eyecatchUrl',
   }).catch(() => null);
   if (!post) return {};
-  const title = `${post.title} | しゅう | Webコーダー ポートフォリオ`;
+  const title = `${post.title} | しゅう | Web制作・開発 ポートフォリオ`;
   const description = post.description || undefined;
   // 記事にアイキャッチがあればそれを、無ければサイト共通のOG画像を使う
   const images = [blogThumbnail(post) ?? '/og-image.png'];

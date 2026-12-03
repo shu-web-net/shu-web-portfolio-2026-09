@@ -3,10 +3,10 @@ import { getProfile, getWorks, getBlogs } from '@/lib/microcms';
 import WorkCard from '@/components/WorkCard';
 
 const STRENGTHS = [
-  ['対話', '顧客と開発チームの通訳', '20年のCS経験に、自分でコードを書ける知見を重ねる。専門用語を顧客に、漠然とした要望を実装可能な形で開発側に、双方向に翻訳します。'],
-  ['協働', '働きやすい空気をつくる', 'CSで培った傾聴と気配りで、チーム内外のやり取りを円滑に。関わる人が動きやすい雰囲気づくりに貢献し、長く続く関係を大切にします。'],
-  ['言語化', '要件もプロンプトも言葉にする', '曖昧な要望や頭の中の仕様を、精度高く言葉に落とす。同じ力で AI から狙った出力を引き出し着手を高速化。生成物は鵜呑みにせず、最終的な品質の責任は自分が持ちます。'],
+  ['対話', '使う人の困りごとを聞き出す', '20年の接客・CSで、お客様のあいまいな困りごとを聞き出し、言葉にしてきました。ECのサポートでは、サービスの「ずれ」が最後にお客様のどんな困りごとになるかを毎日見てきました。専門用語を顧客に、漠然とした要望を実装可能な形で開発側に、双方向に翻訳します。'],
+  ['言語化', '要件もプロンプトも言葉にする', '曖昧な要望や頭の中の仕様を、精度高く言葉に落とす。同じ力で AI から狙った出力を引き出し着手を高速化。速く作った分は、使う人の困りごとが本当に解決しているかを確かめる時間に回します。生成物は鵜呑みにせず、最終的な品質の責任は自分が持ちます。'],
   ['すり合わせ', '疑問はためこまず確認', '作業中に出てきた疑問や確認点は、ためこまずすぐ相談。認識のずれは早く解けば小さく済むので、都度すり合わせて後からの大きな手戻りを防ぎます。'],
+  ['協働', '働きやすい空気をつくる', 'CSで培った傾聴と気配りで、チーム内外のやり取りを円滑に。関わる人が動きやすい雰囲気づくりに貢献し、長く続く関係を大切にします。'],
   ['保守性', '引き継ぎ前提の設計', 'BEM等の命名規則と部品のコンポーネント化で、他の担当者が読んで修正・追加しやすい状態を徹底します。'],
 ];
 
@@ -47,12 +47,12 @@ export default async function Home() {
     <main className="mx-auto max-w-wrap px-6">
       {/* hero */}
       <section className="pb-14 pt-20">
-        <p className="kicker reveal">{profile.catchcopy ?? 'CS20年 × Webコーディング × AI活用'}</p>
+        <p className="kicker reveal">{profile.catchcopy ?? '接客・CS20年 × Web制作・開発 × AI活用'}</p>
         <h1 className="reveal d1 mt-5 text-[clamp(33px,5.6vw,60px)] font-extrabold leading-[1.14] tracking-[-.015em] [text-wrap:balance]">
-          コードも、空気も、<em className="not-italic text-accentink">ととのえる</em>。
+          困りごとを言葉にして、<em className="not-italic text-accentink">かたちにする</em>。
         </h1>
         <p className="reveal d2 mt-[22px] max-w-[40em] text-[17px] leading-[1.9] text-muted">
-          20年のCS経験を土台に、顧客と開発チームの間で認識をそろえ、手戻りのない進行に貢献する Webコーダーです。実装は Next.js / TypeScript / microCMS / WordPress。
+          接客・CS20年で、使う人のあいまいな困りごとを聞き出し、言葉にしてきました。その言語化の力で AI にも的確に指示を出し、速く、確かに作る Web制作・開発者です。実装は Next.js / TypeScript / microCMS / WordPress。
         </p>
         <div className="reveal d3 mt-[26px]">
           <span className="inline-flex items-center gap-2 rounded-full border border-line px-3 py-[5px] font-mono text-[12px] text-muted">

@@ -11,7 +11,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: { page: string } }): Promise<Metadata> {
   return {
-    title: `ブログ（${params.page}ページ目） | しゅう | Webコーダー ポートフォリオ`,
+    title: `ブログ（${params.page}ページ目） | しゅう | Web制作・開発 ポートフォリオ`,
     description: 'Web制作の学習記録・実装tipsから、日々の記録まで。',
   };
 }
